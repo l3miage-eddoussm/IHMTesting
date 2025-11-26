@@ -1,5 +1,7 @@
 # Tests Playwright - TodoList MIAGE
 
+Binome:BERDAI Aymane-EDDOUSSI Mohamed
+
 ## Lancement des tests
 
 npx playwright test
@@ -9,5 +11,6 @@ npx playwright test
 
 - `model.ts` - Fonctions réutilisables (extracteurs, actions, vérifications)
 - `*.spec.ts` - Fichiers de tests par fonctionnalité
+- `ModéleDeTâche` - Notre modèle de tâches
 
 
